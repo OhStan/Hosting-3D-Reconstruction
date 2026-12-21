@@ -1,20 +1,27 @@
-.viewer h3 {
-    position: absolute;
-    top: 5px;
-    left: 5px;
-    z-index: 10;
 
-    margin: 0;
-    padding: 8px 14px;
-
-    color: #000000;
-    font-size: 16px;
-    font-weight: 600;
-    font-family: Arial, sans-serif;
-
-    background: rgba(255, 255, 255, 0.65);
-    border-radius: 6px;
-
-    pointer-events: none;
+.ctrl-notes {
+    width: 400px;
+    margin: 0 auto;
+    box-sizing: border-box;
+    padding: 5px;
+    background: #f5f5f5;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 15px;
+    line-height: 1.5;
 }
 
+.axis-note strong {
+    display: block;
+    margin-bottom: 5px;
+    font-size: 15px;
+}
+
+.axis-note ul {
+    padding-left: 5px;
+    margin: 0;
+}
+
+.axis-x { color: lime; font-weight: bold; }
+.axis-y { color: red; font-weight: bold; }
+.axis-z { color: blue; font-weight: bold; }

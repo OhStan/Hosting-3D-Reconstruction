@@ -133,7 +133,16 @@ function createViewer(modelConfig) {
     
     // Add axes
     const axesHelper = new THREE.AxesHelper(100);
+    
+    // Set custom axis colors
+    axesHelper.setColors(
+    0x00ff00,  // X-axis: Lime
+    0xff0000,  // Y-axis: Red
+    0x0000ff   // Z-axis: Blue
+    );
+    
     scene.add(axesHelper);
+    
     axesHelper.visible = true;
     axesHelper.renderOrder = 999;
 

@@ -1,10 +1,6 @@
 import os
 
-import boto3
 from flask import Flask, jsonify, render_template, make_response
-from dotenv import load_dotenv
-
-load_dotenv()
 
 app = Flask(
     __name__,

@@ -6,7 +6,9 @@
     <meta name="viewport"
           content="width=device-width, initial-scale=1.0">
 
-    <title>3D Reconstruction With Comparison</title>
+    <title>3D Reconstruction With Drone Images</title>
+    
+    <link rel="stylesheet" href="static/css/style.css">
 
     <style>
         body {
@@ -17,8 +19,11 @@
         }
 
         header {
-            padding: 20px;
+            padding: 5px;
+            margin-top: 0px;
+            margin-bottom: 0px;
             text-align: center;
+            line-height: 1.0;
         }
 
         .viewer-container {
@@ -57,10 +62,27 @@
 <body>
 
 <header>
-    <h1>3D Reconstruction With Comparison</h1>
-    <p>This site is to provide the 3D viewing power for .PLY files created by Agisoft Metashape and VGGT. </p>
-    <p>For more details about the project, please visit the <a href="https://github.com/OhStan/3D-Reconstruction-With-Drone-Images/tree/main" target="_blank">link</a>.</p>
+    <h1>3D Reconstruction With Drone Images</h1>
+    <p>This site is to provide the interactive 3D viewer for the .PLY files created by Agisoft Metashape and VGGT. </p>
+    <p>For more details about this project, please visit the <a href="https://github.com/OhStan/3D-Reconstruction-With-Drone-Images/tree/main" target="_blank">link</a>.</p>
 </header>
+
+<div class="ctrl-notes">
+    <small>
+    <strong>Viewer Controls & Axes</strong>
+    <ul>
+        <li><span class="axis-x">X-axis</span>: Lime, pointing East</li>
+        <li><span class="axis-y">Y-axis</span>: Red, pointing North</li>
+        <li><span class="axis-z">Z-axis</span>: Blue, pointing Up (perpendicular to ground)</li>
+        <li>Left mouse click + drag: Rotate</li>
+        <li>Right mouse click + drag: Pan</li>
+        <li>Scroll: Zoom in/out</li>
+        <li>Touch gestures: Rotate, pan, and pinch-to-zoom on mobile. </li>
+        
+    </ul>
+    </small>
+</div>
+
 
 <!-- <button id="resetViewBtn">Reset View</button> -->
 

@@ -1,0 +1,92 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>3D Reconstruction With Comparison</title>
+
+    <style>
+        body {
+            margin: 0;
+            background: #ffffff;
+            color: rgb(0, 0, 0);
+            font-family: Arial, sans-serif;
+        }
+
+        header {
+            padding: 20px;
+            text-align: center;
+        }
+
+        .viewer-container {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 10px;
+            padding: 10px;
+        }
+
+        .viewer {
+            height: 75vh;
+            position: relative;
+            background: #ffffff;
+            overflow: hidden;
+        }
+
+        .viewer canvas {
+            display: block;
+        }
+
+        .viewer h3 {
+            position: absolute;
+            top: 10px;
+            left: 15px;
+            z-index: 1;
+        }
+
+        @media (max-width: 768px) {
+            .viewer-container {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>3D Reconstruction With Comparison</h1>
+    <p>This site is to provide the 3D viewing power for .PLY files created by Agisoft Metashape and VGGT. </p>
+    <p>For more details about the project, please visit the <a href="https://github.com/OhStan/3D-Reconstruction-With-Drone-Images/tree/main" target="_blank">link</a>.</p>
+</header>
+
+<!-- <button id="resetViewBtn">Reset View</button> -->
+
+
+<div class="viewer-container">
+
+    <div class="viewer" id="agisoft-viewer">
+        <h3>Agisoft Metashape</h3>
+    </div>
+
+    <div class="viewer" id="vggt-viewer">
+        <h3>VGGT</h3>
+    </div>
+
+</div>
+
+<script type="importmap">
+{
+  "imports": {
+    "three": "https://cdn.jsdelivr.net/npm/three@0.182.0/build/three.module.js",
+    "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.182.0/examples/jsm/"
+  }
+}
+</script>
+
+<script type="module" src="/static/js/viewer.js"></script>
+
+</body>
+</html>

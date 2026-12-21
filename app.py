@@ -11,7 +11,7 @@ app = Flask(
 def index():
     response = make_response(render_template("index.html"))
     response.headers["Cache-Control"] = "no-cache, must-revalidate"
-    
+
     return render_template("index.html")
 
 

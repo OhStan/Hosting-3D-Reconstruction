@@ -363,6 +363,6 @@ function resetView() {
 }
 
 // Register button event listener
-document.getElementById("resetViewBtn").addEventListener("click", resetView);
+// document.getElementById("resetViewBtn").addEventListener("click", resetView);
 
 
